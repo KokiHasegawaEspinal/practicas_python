@@ -3,9 +3,15 @@
 #lista los números del 1 al 10 y los muestre
 #por pantalla en orden inverso separados por comas.
 
+#numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+#for numero in range (-10, -1, 1):
+#    print(numero)
+
 numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-for i in range (1, 11):
-    if i < 10:
-        print (numeros[-i], end=", ")
+#for i in range (1, 11):
+for a in range (1, 11):
+    if a < 10:
+        print (numeros[-a], end=", ")
     else:
-        print (numeros[-i])
+        print (numeros[-a])
