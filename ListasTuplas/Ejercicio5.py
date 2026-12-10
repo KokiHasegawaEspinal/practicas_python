@@ -10,8 +10,9 @@
 
 numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 #for i in range (1, 11):
-for a in range (1, 11):
-    if a < 10:
-        print (numeros[-a], end=", ")
+#for a in range (1, 11):
+for numero in numeros:
+    if numero < 10:
+        print (numeros[-numero], end=", ")
     else:
-        print (numeros[-a])
+        print (numeros[-numero])
