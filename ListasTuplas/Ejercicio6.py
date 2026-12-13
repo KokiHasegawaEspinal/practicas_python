@@ -25,4 +25,12 @@ for i in range(len(notas_asignaturas)-1, -1, -1):
         asignaturas.pop(i)
         notas_asignaturas.pop(i)
         
-print(f"Debes repetir las siguientes asignaturas: {asignaturas}")
+print(f"Debes repetir las siguientes asignaturas: {(', ').join(asignaturas)}")
+print("#"*20)
+print("#"*20)
+print(*asignaturas, sep=", ")
+print("#"*20)
+print("#"*20)
+
+#for asignatura in asignaturas:
+    
